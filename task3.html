@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+    <link rel="stylesheet" href="task3.css">
+    
+</head>
+<body>
+    <header>
+        <h1><u> OUR PRODUCT - LIST </u></h1>
+         <div class="search-sort-filter">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <select id="sortSelect">
+                <option value="default">Sort By</option>
+                <option value="priceAsc">Price: Low to High</option>
+                <option value="priceDesc">Price: High to Low</option>
+                <option value="nameAsc">Name: A-Z</option>
+                <option value="nameDesc">Name: Z-A</option>
+            </select>
+
+    </header>
+    <main>
+        <aside class="filters">
+            <h2>Filters</h2>
+            <div class="filter-group">
+                <label for="category-filter">Category:</label>
+                <select id="category-filter">
+                    <option value="men's tshirt"></option>
+                    <option value="women tshirt"></option>
+                    <option value="girl tshirt"></option>
+                    <option value="boy tshirt"></option>
+                    <option value="saree for women"></option>
+                    <option value="all">All</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="books">Books</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="price-range">Price Range:</label>
+                <input type="range" id="price-range" min="0" max="1000" value="1000">
+                <span id="current-price">Max: $1000</span>
+            </div>
+        </aside>
+        <section class="product-list">
+            <div class="sort-options">
+                <label for="sort-by">Sort By:</label>
+                <select id="sort-by">
+                    <option value="name-asc">Name (A-Z)</option>
+                    <option value="name-desc">Name (Z-A)</option>
+                    <option value="price-asc">Price (Low to High)</option>
+                    <option value="price-desc">Price (High to Low)</option>
+                </select>
+            </div>
+            <div id="products-container">
+                 <products id="men's tshirt">
+                    <img src="boys jpg.webp">
+                    <p><b>asthetic mens t shirt 
+                        <u> under$250 </u>
+                    </b>
+ 
+                    <price class="$250"></price></p>
+                 </products>
+                 <products id="men's t shirt">
+                    <img src="girls2.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$350 </u></b></p>
+                 </products>
+
+                 <products id="women tshirt">
+                    <img src="girls1.webp">
+                    <p><b>classy women tshirt
+                        <u> under$150 </u></b></p>
+                 </products>
+
+                 <products id="saree">
+                    <img src="boys ,iop.webp">
+                    <p><b>light blue t shirt for men'
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="sareee1.webp">
+                    <p><b>naevy blue saree for womens  
+                        <u> under$1000 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="sareee2.webp">
+                    <p><b>cottton printed saree 
+                        <u> under$1500 </u></b></p>
+                 </products>
+                 
+                 <products id="men's tshirt">
+                    <img src="saree3.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="saree4.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="saree5.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="saree6.jpg">
+                    <p><b>asthetic mens 
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="saree7.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="saree8.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="saree9.webp">
+                    <p><b>asthetic mens tshirt
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="watch1.webp">
+                    <p><b>Boys Watches- Buy Watches for Men Online at the Best Price 
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="watch2.webp">
+                    <p><b>Ecommerce Product Photography for watches 
+                        <u> under$300 </u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="watch3.webp">
+                    <p><b>Rubber 116Plus Color Screen Bluetooth Smart Watch (Black)
+                        <u> under$8000</u></b></p>
+                 </products>
+                 <products id="men's tshirt">
+                    <img src="watch4.webp">
+                    <p><b>Buy Wrist Watches Online for Boys & Girls 
+                       
+                        <u> under$5000 </u></gap></b></p>
+                 </products>
+
+            </div>
+        </section>
+    </main>
+    <script src="task3.js"></script>
+</body>
+</html>
